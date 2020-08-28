@@ -1,6 +1,6 @@
 # SuperLMS Commands
 
-Here are a list of SuperLMS commands that you can use after installing the plugin.
+Here is a list of SuperLMS commands that you can use after installing the plugin.
 
 | Command | Permission | Description |
 | :---: | :---: | :---: |
