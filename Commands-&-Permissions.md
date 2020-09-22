@@ -13,3 +13,4 @@ Here is a list of SuperLMS commands that you can use after installing the plugin
 | /superlms reload \<all\|settings\|languages\> | superlms.admin | Reloads all or certain modules. |
 | /superlms setKit | superlms.admin | Sets your inventory as starting kit for the LMS game. |
 | /superlms setLocation <arena\|lobby\|spawn> | superlms.admin | Sets the locations for different stages of the game. |
+| /superlms stop | superlms.admin | Stops a starting or already started game. |
