@@ -6,6 +6,7 @@ Here is a list of SuperLMS commands that you can use after installing the plugin
 | :---: | :---: | :---: |
 | /superlms | none | Shows informations about the plugin. (author, version, etc.) |
 | /superlms exit | superlms.exit | Join a Last Man Standing game. |
+| /superlms forceStart | superlms.admin | Forces a game to start if there are at least 2 players. |
 | /superlms join | superlms.join | Exit a Last Man Standing game. |
 | /superlms prepare | superlms.admin | Prepares the game. (players will be able to join the game) |
 | /superlms reload \<all\|settings\|languages\> | superlms.admin | Reloads all or certain modules. |
